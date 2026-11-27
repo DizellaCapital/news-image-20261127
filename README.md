@@ -1,9 +1,9 @@
 # THE WORLD TODAY — Friday 27 November 2026
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/news-image-20261127)
+[![Competition](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127)
+[![Rank](https://make.fun/badge/news-image-20261127/DizellaCapital/news-image-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127)
+[![Reward](https://make.fun/badge/news-image-20261127/DizellaCapital/news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127)
 [![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)](https://www.python.org/downloads/release/python-3130/)
-[![entry.png](https://img.shields.io/badge/entry.png-1024x1024-green.svg)](https://make.fun/bounty/news-image-20261127)
 
 A one-page newspaper front page summing up the world's news of
 **Friday 27 November 2026**, built for the
